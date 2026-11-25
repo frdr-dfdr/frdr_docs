@@ -1,6 +1,13 @@
 <h1>Change Log</h1>
 This is a list of changes to FRDR, starting with the most recent:
 
+<strong>2026-11-25</strong>
+<ul>
+    <li>Improve contact data administrator workflow</li>
+    <li>Fix bug preventing setting choice of external review</li>
+    <li>Fix bug preventing removal of External Review Invitations</li>
+</ul>
+
 <strong>2026-10-28</strong>:
 <ul>
     <li>Add moderated contact dataset adminstrator button to datasets</li>
