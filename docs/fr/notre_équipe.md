@@ -26,11 +26,11 @@ showaboutsidebar: true
         <h2 id="équipe-de-developpement">Équipe de développement</h2>
 
         <ul>
-            <li>Joel Farthing, développeur, Université de la Saskatchewan</li>
+            <li>Mohi Uddin Ahmed, développeur, Université de la Saskatchewan</li>
             <li>Richard Gladwin, développeur, Université McMaster</li>
             <li>Shlomi Linoy, Coordinateur de métadonnées, Université McMaster</li>
             <li>Adam McKenzie, analyste en gestion des données de recherche, Université de la Saskatchewan</li>
-            <li>Mike Winter, développeur principal, Université de la Saskatchewan</li>
+            <li>James Sullivan, développeur, Université de la Saskatchewan</li>
             <li>Jin Zhang, développeuse, Université Simon-Fraser</li>
         </ul>
     </div>

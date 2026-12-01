@@ -25,11 +25,11 @@ showaboutsidebar: true
         <h2 id="development-team">Development Team</h2>
 
         <ul>
-            <li>Joel Farthing, Developer, University of Saskatchewan</li>
+            <li>Mohi Uddin Ahmed, Developer, University of Saskatchewan</li>
             <li>Richard Gladwin, Developer, McMaster University</li>
             <li>Shlomi Linoy, Data Discovery Metadata Coordinator, McMaster University</li>
             <li>Adam McKenzie, Research Data Management Analyst, University of Saskatchewan</li>
-            <li>Mike Winter, Senior Developer, University of Saskatchewan</li>
+            <li>James Sullivan, Developer, University of Saskatchewan</li>
             <li>Jin Zhang, Developer, Simon Fraser University</li>
         </ul>
 
