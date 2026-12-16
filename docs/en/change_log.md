@@ -1,6 +1,11 @@
 <h1>Change Log</h1>
 This is a list of changes to FRDR, starting with the most recent:
 
+<strong>2026-12-16</strong>
+<ul>
+    <li>Improve language for contact us and item enquiry pages</li>
+</ul>
+
 <strong>2026-11-25</strong>
 <ul>
     <li>Improve contact data administrator workflow</li>
